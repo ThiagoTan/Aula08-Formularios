@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulários</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Exemplos de Formulários</h1>
+
+    <form action="cadastro" method="post">
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <label for="idNome">Nome</label> 
+            <input type="text" name="nome" id="idNome" placeholder="Digite o seu nome completo" autofocus autocomplete="off"> <br>
+
+            <label for="idEmail">Email</label> 
+            <input type="text" name="email" id="idEmail" required> <br>
+
+            <label for="idSenha">Senha</label>
+            <input type="password" name="senha" id="idSenha">
+
+        </fieldset>
+        <fieldset>
+            <legend>Outros Corpos</legend>
+            <label for="idBusca">Busca</label>
+            <input type="search" name="Busca" id="idBusca"><br>
+
+            <label for="idSite">Site</label>
+            <input type="url" name="Site" id="idSite"><br>
+
+            <label for="idPhone">Phone</label>
+            <input type="tel" name="Phone" id="idPhone"><br>
+
+            <label for="idData">Data</label>
+            <input type="date" name="Data" id="idData"><br>
+
+            <label for="idHora">Hora</label>
+            <input type="time" name="Hora" id="idHora"><br>
+
+            <label for="idReuniao">Reunião</label>
+            <input type="datetime-local" name="Reuniao" id="idReuniao"><br>
+
+            <label for="idMes">Mês</label>
+            <input type="month" name="Mes" id="idMes"><br>
+
+            <label for="idSemana">Semana</label>
+            <input type="week" name="Semana" id="idSemana"><br>
+
+            <label for="idQuantidade">Quantidade</label>
+            <input type="number" name="Quantidade" id="idQuantidade" step="5" min="0" max="50"><br>
+
+            <label for="idTamanho">Tamanho</label>
+            <input type="range" name="Tamanho" id="idTamanho"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Manequim</legend>
+            <input type="radio" name="tam-roupa" id="idP" value="peq"> <label for="idP">Pequeno</label>
+            <input type="radio" name="tam-roupa" id="idM" value="med"> <label for="idM">Médio</label>
+            <input type="radio" name="tam-roupa" id="idG" value="grd"> <label for="idG">Grande</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Cores</legend>
+            <input type="checkbox" name="cores" id="idAzul" value="Azul"> <label for="idAzul">Azul</label> <br>
+            <input type="checkbox" name="cores" id="idVermelho" value="Vermelho"> <label for="idVermelho">Vermelho</label> <br>
+            <input type="checkbox" name="cores" id="idVerde" value="Verde"> <label for="idVerde">Verde</label> <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Modelos</legend>
+            <label for="idObs">Observações</label>
+            <textarea name="Observacao" id="idObs"></textarea> <br>
+
+
+            <label for="idEstilos">Estilos</label>
+            <select name="estilo" id="idEstilos">
+            
+                <option value="" disabled selected>Escolha o Estilo</option>
+
+                <optgroup label="Clássicos">
+                    <option value="501">Esporte</option>
+                    <option value="502">Social</option>
+                    <option value="503">Casual</option>
+                </optgroup>
+
+                <optgroup label="Especiais">
+                    <option value="504">Rock</option>
+                    <option value="505">Praia</option>
+                    <option value="506">Acampamento</option>
+                </optgroup>
+
+            </select>
+
+        </fieldset>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
